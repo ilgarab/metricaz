@@ -20,8 +20,8 @@ export default function Navbar() {
 
   const links = [
     { href: lp("/services/"), label: t("nav.services") },
-    { href: lp("/blog/"), label: t("nav.blog") },
     { href: lp("/about/"), label: t("nav.about") },
+    { href: lp("/blog/"), label: t("nav.blog") },
     { href: lp("/contact/"), label: t("nav.contact") },
   ];
 
