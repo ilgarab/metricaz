@@ -1,8 +1,9 @@
 import { motion } from "framer-motion";
-import { Target, Eye, Crosshair, Shield, Compass, BarChart3, Handshake, Lightbulb } from "lucide-react";
+import { Target, Eye, Crosshair, Shield, Compass, BarChart3, Handshake, Lightbulb, ArrowUpRight } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import SectionHeader from "@/components/SectionHeader";
 import CTABanner from "@/components/CTABanner";
+import { METRIC360_URL } from "@/data/mockData";
 import partnersLight from "@/assets/partners-light.png";
 import partnersDark from "@/assets/partners-dark.png";
 import sectionsImg from "@/assets/xidmetlerimiz-combined.png";
@@ -107,6 +108,17 @@ export default function About() {
               alt="Metric - BI, Alert, AI, Fraud"
               className="w-full rounded-2xl"
             />
+            <div className="mt-6 text-center">
+              <a
+                href={METRIC360_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${t("metric360.nav")} - ${t("a11y.externalHint")}`}
+                className="inline-flex items-center gap-1.5 text-sm font-medium text-primary transition-all duration-200 hover:gap-3"
+              >
+                {t("metric360.link")} <ArrowUpRight aria-hidden="true" focusable="false" size={14} />
+              </a>
+            </div>
           </div>
         </div>
       </section>

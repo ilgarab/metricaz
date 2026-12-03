@@ -261,6 +261,15 @@
       "ctaButton": "Contact us"
     }
   },
+  "metric360": {
+    "nav": "Metric360",
+    "badge": "Unified platform",
+    "title": "All services in one platform",
+    "subtitle": "Metric BI, Metric Alert, Metric AI and Metric Fraud - together in Metric360. Data analytics, reporting, smart alerts, artificial intelligence and fraud control work in one ecosystem.",
+    "cta": "Open Metric360",
+    "modules": ["Business analytics", "Smart alerts", "Artificial intelligence", "Fraud control"],
+    "link": "Explore the Metric360 platform"
+  },
   "a11y": {
     "themeToggle": "Toggle theme",
     "openMenu": "Open menu",
@@ -272,6 +281,7 @@
     "showTestimonial": "Show testimonial {{n}}",
     "scrollTop": "Back to top",
     "whatsapp": "Message us on WhatsApp",
-    "quickActions": "Quick actions"
+    "quickActions": "Quick actions",
+    "externalHint": "opens in a new tab"
   }
 }

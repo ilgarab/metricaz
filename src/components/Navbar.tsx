@@ -1,13 +1,14 @@
 import { useState, useEffect } from "react";
 import { useLocation } from "react-router-dom";
 import { Link, useLocalizedPath } from "@/i18n/Link";
-import { Menu, X, Sun, Moon } from "lucide-react";
+import { Menu, X, Sun, Moon, ArrowUpRight } from "lucide-react";
 import { useTheme } from "@/hooks/useTheme";
 import { useTranslation } from "react-i18next";
 import { Button } from "@/components/ui/button";
 import { motion, AnimatePresence } from "framer-motion";
 import metricLogo from "@/assets/metric-icon.png";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
+import { METRIC360_URL } from "@/data/mockData";
 
 export default function Navbar() {
   const { theme, toggleTheme } = useTheme();
@@ -58,6 +59,16 @@ export default function Navbar() {
               {l.label}
             </Link>
           ))}
+          <a
+            href={METRIC360_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`${t("metric360.nav")} - ${t("a11y.externalHint")}`}
+            className="inline-flex items-center gap-1 rounded-lg px-3.5 py-2 text-sm font-medium text-muted-foreground transition-colors duration-200 hover:bg-muted hover:text-foreground"
+          >
+            {t("metric360.nav")}
+            <ArrowUpRight aria-hidden="true" focusable="false" size={13} />
+          </a>
         </div>
 
         <div className="hidden items-center gap-2 md:flex">
@@ -119,6 +130,16 @@ export default function Navbar() {
                   {l.label}
                 </Link>
               ))}
+              <a
+                href={METRIC360_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${t("metric360.nav")} - ${t("a11y.externalHint")}`}
+                className="inline-flex items-center gap-1 rounded-lg px-4 py-3 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+              >
+                {t("metric360.nav")}
+                <ArrowUpRight aria-hidden="true" focusable="false" size={13} />
+              </a>
               <Button asChild className="mt-2 w-full active:scale-[0.97]">
                 <Link to="/contact/">{t("nav.cta")}</Link>
               </Button>

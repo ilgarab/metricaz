@@ -1,10 +1,11 @@
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
-import { Brain, ChevronRight, LineChart, PieChart, ShieldAlert, Target, Workflow } from "lucide-react";
+import { Brain, ChevronRight, ArrowUpRight, LineChart, PieChart, ShieldAlert, Target, Workflow } from "lucide-react";
 import SectionHeader from "@/components/SectionHeader";
 import CTABanner from "@/components/CTABanner";
 import { Button } from "@/components/ui/button";
 import { Link } from "@/i18n/Link";
+import { METRIC360_URL } from "@/data/mockData";
 
 const icons = [PieChart, LineChart, Workflow, Brain, ShieldAlert, Target];
 
@@ -28,6 +29,11 @@ export default function DataAnalytics() {
             </Button>
             <Button asChild size="lg" variant="outline">
               <Link to="/hesabat-sistemi/">{t("pages.dataAnalytics.ctaSecondary")}</Link>
+            </Button>
+            <Button asChild size="lg" variant="outline" className="gap-2">
+              <a href={METRIC360_URL} target="_blank" rel="noopener noreferrer">
+                {t("metric360.nav")} <ArrowUpRight aria-hidden="true" focusable="false" size={15} />
+              </a>
             </Button>
           </div>
         </div>

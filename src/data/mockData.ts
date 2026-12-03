@@ -1,3 +1,6 @@
+/** Unified platform that joins every Metric service in one place. */
+export const METRIC360_URL = "https://metric360.metric.az/";
+
 export const services = [
   {
     id: "metric-bi",

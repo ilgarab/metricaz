@@ -1,10 +1,11 @@
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
-import { BarChart3, Database, FileSpreadsheet, GaugeCircle, RefreshCw, ShieldCheck } from "lucide-react";
+import { BarChart3, Database, FileSpreadsheet, GaugeCircle, RefreshCw, ShieldCheck, ArrowUpRight } from "lucide-react";
 import SectionHeader from "@/components/SectionHeader";
 import CTABanner from "@/components/CTABanner";
 import { Button } from "@/components/ui/button";
 import { Link } from "@/i18n/Link";
+import { METRIC360_URL } from "@/data/mockData";
 
 const stepIcons = [Database, RefreshCw, BarChart3, GaugeCircle];
 const outcomeIcons = [FileSpreadsheet, ShieldCheck, GaugeCircle];
@@ -30,6 +31,11 @@ export default function ReportingSystem() {
             </Button>
             <Button asChild size="lg" variant="outline">
               <Link to="/services/">{t("pages.reporting.ctaSecondary")}</Link>
+            </Button>
+            <Button asChild size="lg" variant="outline" className="gap-2">
+              <a href={METRIC360_URL} target="_blank" rel="noopener noreferrer">
+                {t("metric360.nav")} <ArrowUpRight aria-hidden="true" focusable="false" size={15} />
+              </a>
             </Button>
           </div>
         </div>

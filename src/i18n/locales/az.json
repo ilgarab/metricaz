@@ -261,6 +261,15 @@
       "ctaButton": "Bizimlə əlaqə"
     }
   },
+  "metric360": {
+    "nav": "Metric360",
+    "badge": "Vahid platforma",
+    "title": "Bütün xidmətlər vahid platformada",
+    "subtitle": "Metric BI, Metric Alert, Metric AI və Metric Fraud - Metric360-da bir yerdə. Data analitikası, hesabatlıq, ağıllı bildirişlər, süni intellekt və fraud nəzarəti eyni ekosistemdə işləyir.",
+    "cta": "Metric360-a keçid",
+    "modules": ["Biznes analitikası", "Ağıllı bildirişlər", "Süni intellekt", "Fraud nəzarəti"],
+    "link": "Metric360 platformasına baxın"
+  },
   "a11y": {
     "themeToggle": "Tema dəyiş",
     "openMenu": "Menyunu aç",
@@ -272,6 +281,7 @@
     "showTestimonial": "{{n}}-ci rəyi göstər",
     "scrollTop": "Yuxarı qayıt",
     "whatsapp": "WhatsApp ilə yazın",
-    "quickActions": "Sürətli əməliyyatlar"
+    "quickActions": "Sürətli əməliyyatlar",
+    "externalHint": "yeni pəncərədə açılır"
   }
 }

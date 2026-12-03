@@ -1,9 +1,10 @@
 import { Link } from "@/i18n/Link";
-import { Mail, Phone, MapPin, Linkedin, Facebook } from "lucide-react";
+import { Mail, Phone, MapPin, Linkedin, Facebook, ArrowUpRight } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import metricLogo from "@/assets/metric-icon.png";
 import trustedLight from "@/assets/tb-trusted-light.svg";
 import trustedDark from "@/assets/tb-trusted-dark.svg";
+import { METRIC360_URL } from "@/data/mockData";
 
 export default function Footer() {
   const { t } = useTranslation();
@@ -43,6 +44,18 @@ export default function Footer() {
           <div>
             <h2 className="mb-4 text-sm font-semibold uppercase tracking-wider text-muted-foreground">{t("footer.servicesTitle")}</h2>
             <ul className="space-y-2.5 text-sm">
+              <li>
+                <a
+                  href={METRIC360_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${t("metric360.nav")} - ${t("a11y.externalHint")}`}
+                  className="inline-flex items-center gap-1 font-medium text-primary transition-all duration-200 hover:gap-2 hover:text-primary/80"
+                >
+                  {t("metric360.nav")}
+                  <ArrowUpRight aria-hidden="true" focusable="false" size={12} />
+                </a>
+              </li>
               {[
                 "Metric BI",
                 "Metric Alert",

@@ -8,6 +8,7 @@ import ServiceCard from "@/components/ServiceCard";
 import TestimonialSlider from "@/components/TestimonialSlider";
 import StatCounter from "@/components/StatCounter";
 import CTABanner from "@/components/CTABanner";
+import Metric360Banner from "@/components/Metric360Banner";
 import { services } from "@/data/mockData";
 import heroBgDark from "@/assets/hero-bg-dark.jpg";
 import heroBgLight from "@/assets/hero-bg-light.jpg";
@@ -125,6 +126,8 @@ export default function Index() {
           </div>
         </div>
       </section>
+
+      <Metric360Banner />
 
       {/* Partners */}
       <section className="section-padding bg-card/30">

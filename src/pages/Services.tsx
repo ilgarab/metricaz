@@ -4,6 +4,7 @@ import { Link } from "@/i18n/Link";
 import SectionHeader from "@/components/SectionHeader";
 import ServiceCard from "@/components/ServiceCard";
 import CTABanner from "@/components/CTABanner";
+import Metric360Banner from "@/components/Metric360Banner";
 import { services } from "@/data/mockData";
 
 export default function Services() {
@@ -43,6 +44,8 @@ export default function Services() {
           </div>
         </div>
       </section>
+
+      <Metric360Banner />
 
       <CTABanner
         title={t("cta.servicesTitle")}
