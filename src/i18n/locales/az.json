@@ -267,7 +267,7 @@
     "title": "Bütün xidmətlər vahid platformada",
     "subtitle": "Metric BI, Metric Alert, Metric AI və Metric Fraud - Metric360-da bir yerdə. Data analitikası, hesabatlıq, ağıllı bildirişlər, süni intellekt və fraud nəzarəti eyni ekosistemdə işləyir.",
     "cta": "Metric360-a keçid",
-    "modules": ["Biznes analitikası", "Ağıllı bildirişlər", "Süni intellekt", "Fraud nəzarəti"],
+    "modules": ["Biznes analitikası", "Ağıllı bildirişlər", "Süni intellekt", "Fraud nəzarəti", "Task Management", "İş axını"],
     "link": "Metric360 platformasına baxın"
   },
   "a11y": {

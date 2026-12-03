@@ -267,7 +267,7 @@
     "title": "All services in one platform",
     "subtitle": "Metric BI, Metric Alert, Metric AI and Metric Fraud - together in Metric360. Data analytics, reporting, smart alerts, artificial intelligence and fraud control work in one ecosystem.",
     "cta": "Open Metric360",
-    "modules": ["Business analytics", "Smart alerts", "Artificial intelligence", "Fraud control"],
+    "modules": ["Business analytics", "Smart alerts", "Artificial intelligence", "Fraud control", "Task Management", "Workflow"],
     "link": "Explore the Metric360 platform"
   },
   "a11y": {

@@ -1,10 +1,10 @@
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
-import { ArrowUpRight, BellRing, BrainCircuit, LayoutDashboard, ShieldAlert } from "lucide-react";
+import { ArrowUpRight, BellRing, BrainCircuit, LayoutDashboard, ListChecks, ShieldAlert, Workflow } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { METRIC360_URL } from "@/data/mockData";
 
-const moduleIcons = [LayoutDashboard, BellRing, BrainCircuit, ShieldAlert];
+const moduleIcons = [LayoutDashboard, BellRing, BrainCircuit, ShieldAlert, ListChecks, Workflow];
 
 /** Unified Metric360 platform banner: links out to the platform that joins all services. */
 export default function Metric360Banner() {

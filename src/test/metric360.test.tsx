@@ -45,4 +45,19 @@ describe("Metric360 platform link", () => {
     expect(link).toHaveAttribute("href", METRIC360_URL);
     expect(link).toHaveAttribute("target", "_blank");
   });
+
+  it("lists every module of the platform, including Task Management and İş axını", () => {
+    render(<Metric360Banner />);
+
+    for (const m of [
+      "Biznes analitikası",
+      "Ağıllı bildirişlər",
+      "Süni intellekt",
+      "Fraud nəzarəti",
+      "Task Management",
+      "İş axını",
+    ]) {
+      expect(screen.getByText(m)).toBeInTheDocument();
+    }
+  });
 });
