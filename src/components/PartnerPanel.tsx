@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next";
-import partnerPanel from "@/assets/partner-logo-panel.webp.asset.json";
+import partnerPanelSrc from "@/assets/partner-logo-panel.webp";
 
 export default function PartnerPanel() {
   const { t } = useTranslation();
@@ -7,7 +7,7 @@ export default function PartnerPanel() {
   return (
     <div className="mx-auto max-w-5xl pb-1">
       <img
-        src={partnerPanel.url}
+        src={partnerPanelSrc}
         alt={t("partners.alt")}
         loading="lazy"
         decoding="async"
