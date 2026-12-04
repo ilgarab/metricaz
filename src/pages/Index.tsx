@@ -12,7 +12,7 @@ import Metric360Banner from "@/components/Metric360Banner";
 import { services } from "@/data/mockData";
 import heroBgDark from "@/assets/hero-bg-dark.jpg";
 import heroBgLight from "@/assets/hero-bg-light.jpg";
-import PartnerGrid from "@/components/PartnerGrid";
+import PartnerPanel from "@/components/PartnerPanel";
 import cooperationMapLight from "@/assets/metric-cooperation-map-light.png";
 import cooperationMapDark from "@/assets/metric-cooperation-map-dark.png";
 import { useTheme } from "@/hooks/useTheme";
@@ -154,7 +154,7 @@ export default function Index() {
               className="mx-auto hidden h-auto w-1/2 object-contain dark:block md:w-full"
             />
           </motion.div>
-          <PartnerGrid />
+          <PartnerPanel />
         </div>
       </section>
 

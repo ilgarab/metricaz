@@ -4,7 +4,7 @@ import { useTranslation } from "react-i18next";
 import SectionHeader from "@/components/SectionHeader";
 import CTABanner from "@/components/CTABanner";
 import { METRIC360_URL } from "@/data/mockData";
-import PartnerGrid from "@/components/PartnerGrid";
+import PartnerPanel from "@/components/PartnerPanel";
 import sectionsImg from "@/assets/xidmetlerimiz-combined.png";
 import aboutHeroImg from "@/assets/about-hero.png";
 import cooperationMapLight from "@/assets/metric-cooperation-map-light.png";
@@ -160,7 +160,7 @@ export default function About() {
               className="mx-auto hidden h-auto w-1/2 object-contain dark:block md:w-full"
             />
           </motion.div>
-          <PartnerGrid />
+          <PartnerPanel />
         </div>
       </section>
 
